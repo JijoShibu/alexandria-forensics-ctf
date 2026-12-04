@@ -1,0 +1,8 @@
+# Keep checked-in player briefs and checksums byte-identical on Windows and Linux.
+README_PLAYER.md -text
+SHA256SUMS.txt -text
+*.pcap binary
+*.dd binary
+*.wav binary
+*.png binary
+*.zip binary
