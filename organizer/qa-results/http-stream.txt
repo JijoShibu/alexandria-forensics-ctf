@@ -1,0 +1,21 @@
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 1
+Node 0: 10.77.0.23:41001
+Node 1: 10.77.0.5:80
+76
+GET /last_message.txt HTTP/1.1
+Host: alexandria.test
+Connection: close
+
+
+	126
+HTTP/1.1 200 OK
+Content-Type: text/plain
+Content-Length: 42
+Connection: close
+
+Relay message: FLAG{SILENT_PACKETS_SPEAK}
+
+===================================================================

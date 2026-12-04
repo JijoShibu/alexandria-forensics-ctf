@@ -1,0 +1,6 @@
+ALEXANDRIA FIELD NOTE
+
+The west gate was used at 03:17.
+The last relay message was not an accident.
+
+FLAG{THE_NOTE_WAS_DELETED}

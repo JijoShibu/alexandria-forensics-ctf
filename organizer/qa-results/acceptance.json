@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "tshark_version": "TShark (Wireshark) 4.6.6.",
+  "http_requests": [
+    "0\t/health",
+    "1\t/last_message.txt"
+  ],
+  "single_packet_flag": true,
+  "disk_deleted_listing": "r/r * 5:\tlast_note.txt",
+  "filesystem": "FAT16",
+  "recovered_note_matches_original": true,
+  "audio": {
+    "seconds": 28.08,
+    "morse_from_samples": ".-- . ... - / --. .- - . / ----- ...-- .---- --...",
+    "decoded": "WEST GATE 0317",
+    "peak": 13000
+  },
+  "player_zip_allowlists_and_hashes": "PASS",
+  "manual_tests": "Record GUI, listening and novice tests separately."
+}
